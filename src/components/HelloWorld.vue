@@ -16,7 +16,7 @@ const count = ref(0)
     </div>
     <div>
       <h1>Get started</h1>
-      <p>Edit muutos<code>src/App.vue</code> and save to test <code>HMR</code></p>
+      <p>Edit muutos 2<code>src/App.vue</code> and save to test <code>HMR</code></p>
     </div>
     <button class="counter" @click="count++">Count is {{ count }}</button>
   </section>
