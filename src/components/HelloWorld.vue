@@ -21,13 +21,9 @@ function analyzeSentiment() {
 <template>
   <section id="center">
     <div>
-<<<<<<< HEAD
       <h1>Sentiment Analysis</h1>
       <p>Analyze the emotion behind any text</p>
-=======
-      <h1>Get started</h1>
-      <p>Edit muutos 2<code>src/App.vue</code> and save to test <code>HMR</code></p>
->>>>>>> d38988b4b44b970903ea3e82677f81ce14d08494
+
     </div>
     <div class="analyzer">
       <textarea
